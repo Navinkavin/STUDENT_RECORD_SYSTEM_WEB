@@ -1,0 +1,61 @@
+/* General webpage styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #1f2937;
+    margin-top: 40px;
+}
+
+/* Welcome message */
+p {
+    text-align: center;
+    color: #555555;
+}
+
+/* Main section */
+.container {
+    width: 400px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section heading */
+h2 {
+    color: #333333;
+}
+
+/* Dropdown and input fields */
+select,
+input,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Button styling */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #1d4ed8;
+}
